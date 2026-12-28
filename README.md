@@ -1,36 +1,32 @@
-#  CodeQuest
+# CodeQuest
 
-A collection of small projects, experiments, and challenges I build
-while learning new concepts and technologies.
+### A collection of small projects, experiments, and challenges along the journey of exploring code and technology.
 
-Every project is a small quest to understand something by actually
-building it.
+Every project is a little quest - an opportunity to explore an idea, figure things out, try something new, and turn curiosity into something tangible.
 
-> Learn → Build → Experiment → Understand → Quest Complete ✓
+From concepts worth understanding to experiments worth keeping, this is where the journey gets documented.
 
-<!--## 🗺️ Quests
-
-### ⚔️ Quest 01 — JavaScript Calculator
-**Goal:** Understand DOM manipulation and event handling.
-
-**Tech:** HTML, CSS, JavaScript
-
-🔗 [View Project](./javascript-calculator)
+> **Learn → Build → Experiment → Understand → Quest Complete ✓**
 
 ---
 
-### ⚔️ Quest 02 — To-Do List
-**Goal:** Learn CRUD operations and LocalStorage.
+## The Quest Log
 
-**Tech:** HTML, CSS, JavaScript
+A growing collection of things explored, built and documented along the way.
 
-🔗 [View Project](./todo-list)
+| Name | Description | Link | Technologies |
+|---|---|---|---|
+| ML Lab | Notes, implementations and experiments exploring machine learning concepts and algorithms. | [Explore](https://github.com/mssrishtisharmaa/ML-Lab) | Python, NumPy, Pandas, Scikit-learn |
+
 
 ---
 
-### ⚔️ Quest 03 — TF-IDF Sentiment Analysis
-**Goal:** Understand text preprocessing and TF-IDF.
+## A Note on the Journey
 
-**Tech:** Python, Scikit-learn
+Not every quest needs to be a big project. Sometimes it's a small experiment, a concept finally understood, a problem solved or an idea worth exploring.
 
-🔗 [View Project](./tfidf-sentiment) -->
+Some quests are completed, some are still in progress, and some might lead to entirely new ones.
+
+That's what makes this collection an ongoing journey.
+
+**One quest at a time.**
